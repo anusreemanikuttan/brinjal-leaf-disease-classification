@@ -63,3 +63,4 @@ The trained model is saved as `brinjal_disease_model.keras`.
 ## Dataset Reference
 
 The dataset was obtained from Kaggle. Please refer to the original dataset page for the source and usage terms.
+
