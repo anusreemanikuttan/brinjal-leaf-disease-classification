@@ -11,12 +11,13 @@ This project uses a pre-trained MobileNetV2 model to classify brinjal leaf image
 ## Dataset
 
 - **Source:** Kaggle
+- **Dataset:** [Brinjal Leaf Dataset](https://www.kaggle.com/datasets/mdrezaulkarimkyau/brinjal-leaf-dataset)
 - **Training images:** 2,216
 - **Testing images:** 633
 - **Total images:** 2,849
 - **Input image size:** 224 × 224 pixels
 
-The dataset is not included in this repository. Refer to the original Kaggle dataset for access.
+The dataset can be downloaded directly from Kaggle using the link provided above.
 
 ## Model Architecture
 
@@ -60,7 +61,9 @@ The dataset is not included in this repository. Refer to the original Kaggle dat
 
 The trained model is saved as `brinjal_disease_model.keras`.
 
-## Dataset Reference
+## 🌱 Explore the Project
 
-The dataset was obtained from Kaggle. Please refer to the original dataset page for the source and usage terms.
+Curious about how it works? Take a look through the notebooks, explore the model implementation, and see how MobileNetV2 performs on brinjal leaf images.
+
+⭐ If you find this project interesting, consider giving the repository a star!
 
